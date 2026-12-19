@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0%3A27292D%2C60%3A27292D%2C100%3A4E7480&amp;text=FELYPE%20ULIAN%20RODRIGUES&amp;fontSize=49&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=38" width="100%" alt="Felype Ulian Rodrigues">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=1000&amp;color=527F8D&amp;center=true&amp;vCenter=true&amp;width=1100&amp;height=65&amp;lines=ESTUDANTE%20DE%20DESENVOLVIMENTO%20DE%20SISTEMAS%3BHTML%20%7C%20CSS%20%7C%20PHP%20%7C%20PYTHON%20%7C%20SQL%3BAPRENDENDO%20UI%2FUX%20E%20BANCO%20DE%20DADOS" width="100%" alt="Estudante de Desenvolvimento de Sistemas · HTML, CSS, PHP, Python e SQL · Aprendendo UI/UX e banco de dados">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=1000&amp;color=527F8D&amp;center=true&amp;vCenter=true&amp;width=1100&amp;height=65&amp;lines=ESTUDANTE%20DE%20DESENVOLVIMENTO%20DE%20SISTEMAS%3BHTML%20%7C%20CSS%20%7C%20PHP%20%7C%20PYTHON%20%7C%20SQL%3BUX%2FUI%20DESIGN%20%7C%20FIGMA%20%7C%20BANCO%20DE%20DADOS" width="100%" alt="Estudante de Desenvolvimento de Sistemas · HTML, CSS, PHP, Python e SQL · UX/UI Design, Figma e banco de dados">
 
 Mauá, São Paulo, Brasil
 
@@ -12,13 +12,13 @@ Mauá, São Paulo, Brasil
 
 Sou estudante de **Desenvolvimento de Sistemas no SENAI Armando de Arruda Pereira**, em São Caetano do Sul. Estou construindo minha base em desenvolvimento web e tenho interesse em seguir na área de **banco de dados**.
 
-Estudo **HTML, CSS, PHP e SQL**, incluindo criação de tabelas, e também tenho conhecimentos de **Python e lógica de programação**. Aplico o que aprendo em projetos acadêmicos, praticando organização de páginas, formulários, autenticação e gerenciamento de dados.
+Estudo **HTML, CSS, PHP e SQL**, incluindo criação de tabelas, e também tenho conhecimentos de **Python e lógica de programação**. Aplico o que aprendo em projetos acadêmicos, praticando organização de páginas, formulários, autenticação e gerenciamento de dados. Também tenho conhecimentos de **UX/UI Design**, com experiência em criação de interfaces, prototipagem e guias de estilo no **Figma**.
 
 ### About me
 
 I'm a **Systems Development student at SENAI Armando de Arruda Pereira**, in São Caetano do Sul, Brazil. I'm building a foundation in web development and interested in pursuing a career focused on **databases**.
 
-I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some knowledge of **Python and programming fundamentals**. My academic projects help me practice page structure, forms, authentication and data management.
+I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some knowledge of **Python and programming fundamentals**. My academic projects help me practice page structure, forms, authentication and data management. I also have knowledge of **UX/UI Design**, including interface design, prototyping and style guides in **Figma**.
 
 ## ⚡ Tecnologias
 
@@ -28,11 +28,26 @@ I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some
   <img src="https://img.shields.io/badge/PHP-27292D?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
   <img src="https://img.shields.io/badge/Python-27292D?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
   <img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Figma-27292D?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma">
+  <img src="https://img.shields.io/badge/UX%2FUI%20Design-27292D?style=for-the-badge" alt="UX/UI Design">
 </p>
 
-## 🧠 O que estou aprendendo
+## 🎨 UX/UI Design
 
-- **UI/UX** — estudo de interfaces e experiência do usuário.
+- Design de interfaces mobile e foco na experiência do usuário.
+- Prototipagem de alta fidelidade no Figma.
+- Guias de estilo, componentes e identidade visual.
+
+### 🌱 Verde em Casa | Projeto de UX/UI
+
+Projeto acadêmico de um aplicativo mobile que ajuda pessoas a conhecer espécies de plantas, encontrar as mais adequadas ao seu ambiente e aprender a cuidar delas. O projeto inclui identidade visual, style guide e telas de alta fidelidade.
+
+**Ferramenta:** Figma
+
+[![Ver projeto no Figma](https://img.shields.io/badge/Ver%20projeto%20no%20Figma-4E7480?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com/design/xNRVul4HtoJvGtYXECjkkA/Style-Guide?node-id=0-1)
+
+## 🧠 O que estou aprofundando
+
 - **Banco de dados** — fundamentos de SQL e criação de tabelas.
 
 ## 🎯 Próximos passos
