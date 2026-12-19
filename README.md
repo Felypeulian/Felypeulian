@@ -32,7 +32,7 @@ I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some
   <img src="https://img.shields.io/badge/CSS3-27292D?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS3">
   <img src="https://img.shields.io/badge/PHP-27292D?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
   <img src="https://img.shields.io/badge/Python-27292D?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge&logo=databricks&logoColor=FFFFFF" alt="SQL">
+  <img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge&logo=databasedotcom&logoColor=FFFFFF" alt="SQL">
   <img src="https://img.shields.io/badge/Figma-27292D?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma">
 </p>
 
