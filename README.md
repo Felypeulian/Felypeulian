@@ -32,7 +32,7 @@ I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some
   <img src="https://img.shields.io/badge/CSS3-27292D?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS3">
   <img src="https://img.shields.io/badge/PHP-27292D?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
   <img src="https://img.shields.io/badge/Python-27292D?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="SQL">
+  <img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIgMiAyOCAyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgN2E5IDQgMCAxIDEgMTggMEE5IDQgMCAxIDEgMyA3djE1YTkgNCAwIDAgMCAxMSAzLjlNMjEgN3YxNC41TTMgMTJhOSA0IDAgMCAwIDE4IDBNMyAxN2E5IDQgMCAwIDAgMTggME0xOSAyNC41QTEuNSAxLjUgMCAwIDAgMTYgMjQuNSAxLjUgMS41IDAgMCAwIDE3LjUgMjYgMS41IDEuNSAwIDAgMSAxOSAyNy41IDEuNSAxLjUgMCAwIDEgMTYgMjcuNU0yMSAyNC41YTEuNSAxLjUgMCAwIDEgMyAwdjNhMS41IDEuNSAwIDAgMS0zIDB6TTIzIDI3LjhsMS41IDEuN00yNiAyM3Y2aDMiLz48cGF0aCBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTUuOCAxMi4zaDBtMCA1aDBtMCA1aDAiLz48L3N2Zz4" alt="SQL">
   <img src="https://img.shields.io/badge/Figma-27292D?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma">
 </p>
 
