@@ -78,7 +78,6 @@ Projeto acadêmico de um aplicativo mobile que ajuda pessoas a conhecer espécie
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4E7480?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/felype-ulian-438063347/)
 [![Gmail](https://img.shields.io/badge/Gmail-4E7480?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:fe1812ulian@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-4E7480?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/felypinhou/)
 
 </div>
 
