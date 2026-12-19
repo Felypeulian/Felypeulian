@@ -42,14 +42,6 @@ I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some
 - Prototipagem de alta fidelidade no Figma.
 - Guias de estilo, componentes e identidade visual.
 
-### 🌱 Verde em Casa | Projeto de UX/UI
-
-Projeto acadêmico de um aplicativo mobile que ajuda pessoas a conhecer espécies de plantas, encontrar as mais adequadas ao seu ambiente e aprender a cuidar delas. O projeto inclui identidade visual, style guide e telas de alta fidelidade.
-
-**Ferramenta:** Figma
-
-[![Ver projeto no Figma](https://img.shields.io/badge/Ver%20projeto%20no%20Figma-4E7480?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com/design/xNRVul4HtoJvGtYXECjkkA/Style-Guide?node-id=0-1)
-
 ## 🧠 O que estou aprofundando
 
 - 🗄️ **Banco de dados** — fundamentos de SQL e criação de tabelas.
