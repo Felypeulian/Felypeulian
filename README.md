@@ -32,7 +32,7 @@ I'm studying **HTML, CSS, PHP and SQL**, including table creation, and have some
   <img src="https://img.shields.io/badge/CSS3-27292D?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS3">
   <img src="https://img.shields.io/badge/PHP-27292D?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP">
   <img src="https://img.shields.io/badge/Python-27292D?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
-  <img src=<img src="https://img.shields.io/badge/SQL-27292D?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="SQL">
+  <img src="assets/sql-badge.svg" alt="SQL" height="28">
   <img src="https://img.shields.io/badge/Figma-27292D?style=for-the-badge&logo=figma&logoColor=FFFFFF" alt="Figma">
 </p>
 
@@ -78,6 +78,7 @@ Projeto acadêmico de um aplicativo mobile que ajuda pessoas a conhecer espécie
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4E7480?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/felype-ulian-438063347/)
 [![Gmail](https://img.shields.io/badge/Gmail-4E7480?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:fe1812ulian@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-4E7480?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/felypinhou/)
 
 </div>
 
